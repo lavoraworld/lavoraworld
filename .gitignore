@@ -1,0 +1,27 @@
+# Private keys and environment files
+*-keypair.json
+id.json
+*.pem
+*.p8
+.env
+.env.*
+!.env.example
+secrets/
+keystore/
+
+# Solana / Anchor build and local validator output
+target/
+.anchor/
+test-ledger/
+*.so
+
+# JavaScript dependencies and test reports
+node_modules/
+coverage/
+*.log
+
+# Local backups and editor files
+.backups/
+.DS_Store
+.idea/
+.vscode/
